@@ -246,7 +246,7 @@
         {
           "id": "opt_dryriver",
           "name": "Dry River",
-          "fileName": "pak02_dir.vpk",
+          "fileName": "pak57_dir.vpk",
           "infoRu": "Убирает речку",
           "infoEn": "Removes the river",
           "image": "DryRiver.jpg",
@@ -255,7 +255,7 @@
         {
           "id": "opt_misc",
           "name": "Misc Optimizations",
-          "fileName": "pak06_dir.vpk",
+          "fileName": "pak59_dir.vpk",
           "infoRu": "Удаляет эффекты частиц на зданиях, частицы снарядов/разрушений от атак башен, упрощает эффект глифа",
           "infoEn": "Removes particle effects on buildings, projectile/destruction particles from tower attacks, simplifies glyph effect",
           "image": "MiscOptimizations.jpg",
@@ -278,7 +278,7 @@
         {
           "id": "opt_removefoliage",
           "name": "Remove Foliage",
-          "fileName": "pak03_dir.vpk",
+          "fileName": "pak58_dir.vpk",
           "infoRu": "Удаляет кусты, цветы, камни и другие элементы ландшафта",
           "infoEn": "Removes bushes, flowers, rocks and other landscape elements",
           "image": "RemoveFoliage.jpg",
@@ -353,15 +353,15 @@
           "id": "spec_largerminimap",
           "name": "Larger Minimap",
           "fileName": "pak98_dir.vpk",
-          "infoRu": "Увеличивает миникарту",
-          "infoEn": "Makes the minimap larger"
+          "infoRu": "Увеличивает миникарту. Вместе с худом из раздела «Худы» нижняя панель худа станет стандартной",
+          "infoEn": "Makes the minimap larger. With a HUD from the HUDs section, that HUD's bottom panel turns back to default"
         },
         {
           "id": "spec_largertimer",
           "name": "Larger Timer",
           "fileName": "pak99_dir.vpk",
-          "infoRu": "Увеличивает игровой таймер",
-          "infoEn": "Makes the game timer larger"
+          "infoRu": "Увеличивает игровой таймер. Вместе с худом из раздела «Худы» верхняя панель худа станет стандартной",
+          "infoEn": "Makes the game timer larger. With a HUD from the HUDs section, that HUD's top bar turns back to default"
         },
         {
           "id": "spec_objectivetimers",
