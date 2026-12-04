@@ -75,7 +75,7 @@
         {
           "id": "tree_cartoon",
           "name": "Cartoon",
-          "fileName": "pak16_dir.vpk",
+          "fileName": "pak51_dir.vpk",
           "infoRu": "Меняет деревья на мультяшные",
           "infoEn": "Replaces trees with cartoon models",
           "image": "Cartoon.jpg",
@@ -84,7 +84,7 @@
         {
           "id": "tree_cone",
           "name": "Cone",
-          "fileName": "pak18_dir.vpk",
+          "fileName": "pak52_dir.vpk",
           "infoRu": "Меняет деревья на сосны",
           "infoEn": "Replaces trees with pine trees",
           "image": "Cone.jpg",
@@ -93,7 +93,7 @@
         {
           "id": "tree_lowpoly",
           "name": "LowPoly",
-          "fileName": "pak20_dir.vpk",
+          "fileName": "pak53_dir.vpk",
           "infoRu": "Меняет деревья на низко-полигонные",
           "infoEn": "Replaces trees with low-poly models",
           "image": "LowPoly_Trees.jpg",
@@ -102,7 +102,7 @@
         {
           "id": "tree_lowpolyv1",
           "name": "LowPoly v1",
-          "fileName": "pak32_dir.vpk",
+          "fileName": "pak54_dir.vpk",
           "infoRu": "Меняет деревья на низко-полигонные",
           "infoEn": "Replaces trees with low-poly models",
           "image": "LowPoly_v1.jpg",
@@ -111,7 +111,7 @@
         {
           "id": "tree_shrub",
           "name": "Shrub",
-          "fileName": "pak19_dir.vpk",
+          "fileName": "pak55_dir.vpk",
           "infoRu": "Меняет деревья на кустарники",
           "infoEn": "Replaces trees with shrubs",
           "image": "Shrub.jpg",
@@ -120,7 +120,7 @@
         {
           "id": "tree_small",
           "name": "Small",
-          "fileName": "pak11_dir.vpk",
+          "fileName": "pak56_dir.vpk",
           "infoRu": "Меняет деревья на маленькие",
           "infoEn": "Replaces trees with small models",
           "image": "Small.png",
@@ -198,6 +198,37 @@
       ]
     },
     {
+      "id": "huds",
+      "nameRu": "Худы",
+      "nameEn": "HUDs",
+      "singleSelect": true,
+      "items": [
+        {
+          "id": "hud_defaultlite",
+          "name": "Default Lite Hud",
+          "fileName": "pak46_dir.vpk",
+          "infoRu": "Облегчённый стандартный HUD: вместо текстур фона полупрозрачные панели",
+          "infoEn": "A lighter default HUD: translucent panels instead of background textures"
+        },
+        {
+          "id": "hud_smaller",
+          "name": "Smaller Hud",
+          "fileName": "pak67_dir.vpk",
+          "infoRu": "Уменьшает HUD",
+          "infoEn": "Makes the HUD smaller"
+        },
+        {
+          "id": "hud_transparent",
+          "name": "Transparent Hud",
+          "fileName": "pak28_dir.vpk",
+          "infoRu": "Делает большинство элементов HUD прозрачными, удаляет некоторые бесполезные функции, обязательно используйте стандартный HUD",
+          "infoEn": "Makes most HUD elements transparent, removes unnecessary features; use default HUD",
+          "image": "TransparentHud.jpg",
+          "imageMaxHeight": 470
+        }
+      ]
+    },
+    {
       "id": "optimizations",
       "nameRu": "Оптимизации",
       "nameEn": "Optimizations",
@@ -229,6 +260,20 @@
           "infoEn": "Removes particle effects on buildings, projectile/destruction particles from tower attacks, simplifies glyph effect",
           "image": "MiscOptimizations.jpg",
           "imageMaxHeight": 450
+        },
+        {
+          "id": "opt_mapeffects",
+          "name": "No Unnecessary Map Effects",
+          "fileName": "pak37_dir.vpk",
+          "infoRu": "Удаляет лишние эффекты на карте: птиц, бабочек, насекомых, огни, свечение и анимацию течения воды",
+          "infoEn": "Removes unnecessary map effects: birds, butterflies, insects, flames, glows and flowing water animation"
+        },
+        {
+          "id": "opt_models",
+          "name": "No Unnecessary Models",
+          "fileName": "pak36_dir.vpk",
+          "infoRu": "Удаляет лишние декоративные модели на карте: кусты, цветы, камни, мусор, свечи, животных, украшения лагерей и т.п.",
+          "infoEn": "Removes unnecessary decorative models from the map: bushes, flowers, rocks, debris, candles, wildlife, camp decorations, etc."
         },
         {
           "id": "opt_removefoliage",
@@ -305,13 +350,41 @@
       "singleSelect": false,
       "items": [
         {
-          "id": "spec_tower",
-          "name": "Towers Radiuses",
-          "fileName": "pak34_dir.vpk",
-          "infoRu": "Добавляет радиусы атаки и реагра под башнями",
-          "infoEn": "Shows tower attack and re-aggro radiuses under towers",
-          "image": "TowerRe-AggroRadius.jpg",
-          "imageMaxHeight": 450
+          "id": "spec_largerminimap",
+          "name": "Larger Minimap",
+          "fileName": "pak98_dir.vpk",
+          "infoRu": "Увеличивает миникарту",
+          "infoEn": "Makes the minimap larger"
+        },
+        {
+          "id": "spec_largertimer",
+          "name": "Larger Timer",
+          "fileName": "pak99_dir.vpk",
+          "infoRu": "Увеличивает игровой таймер",
+          "infoEn": "Makes the game timer larger"
+        },
+        {
+          "id": "spec_objectivetimers",
+          "name": "Objective Timers",
+          "fileName": "pak76_dir.vpk",
+          "infoRu": "Делает таймеры игровых событий компактными: только иконка и обратный отсчёт, без названий",
+          "infoEn": "Makes objective timers compact: just an icon and a countdown, no names"
+        },
+        {
+          "id": "spec_removeinnate",
+          "name": "Remove Innate Icon",
+          "fileName": "pak49_dir.vpk",
+          "infoRu": "Убирает иконку врождённой способности героя из HUD",
+          "infoEn": "Removes the hero's innate ability icon from the HUD"
+        },
+        {
+          "id": "spec_networth",
+          "name": "Show Networth",
+          "fileName": "pak26_dir.vpk",
+          "infoRu": "Показывает текущий нетворс под крипстатом",
+          "infoEn": "Shows current networth below the creep score",
+          "image": "ShowNetworth.jpg",
+          "imageMaxHeight": 250
         },
         {
           "id": "spec_techies",
@@ -323,22 +396,20 @@
           "imageMaxHeight": 450
         },
         {
-          "id": "spec_transpHud",
-          "name": "Transparent Hud",
-          "fileName": "pak28_dir.vpk",
-          "infoRu": "Делает большинство элементов HUD прозрачными, удаляет некоторые бесполезные функции, обязательно используйте стандартный HUD",
-          "infoEn": "Makes most HUD elements transparent, removes unnecessary features; use default HUD",
-          "image": "TransparentHud.jpg",
-          "imageMaxHeight": 470
+          "id": "spec_techiesminimapicon",
+          "name": "Techies Minimap Hero Icon",
+          "fileName": "pak50_dir.vpk",
+          "infoRu": "Меняет иконку Течиса на миникарте",
+          "infoEn": "Changes the Techies icon on the minimap"
         },
         {
-          "id": "spec_networth",
-          "name": "Show Networth",
-          "fileName": "pak26_dir.vpk",
-          "infoRu": "Показывает текущий нетворс под крипстатом",
-          "infoEn": "Shows current networth below the creep score",
-          "image": "ShowNetworth.jpg",
-          "imageMaxHeight": 250
+          "id": "spec_tower",
+          "name": "Towers Radiuses",
+          "fileName": "pak34_dir.vpk",
+          "infoRu": "Добавляет радиусы атаки и реагра под башнями",
+          "infoEn": "Shows tower attack and re-aggro radiuses under towers",
+          "image": "TowerRe-AggroRadius.jpg",
+          "imageMaxHeight": 450
         }
       ]
     },
