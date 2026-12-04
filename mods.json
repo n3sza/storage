@@ -13,7 +13,8 @@
         {
           "id": "terrain_dark",
           "name": "Dark",
-          "fileName": "pak14_dir.vpk",
+          "fileName": "pak87_dir.vpk",
+          "size": 33089193,
           "infoRu": "Меняет ландшафт на темный",
           "infoEn": "Replaces the terrain with a dark theme",
           "image": "Dark.jpg",
@@ -22,7 +23,8 @@
         {
           "id": "terrain_darkpoly",
           "name": "DarkPoly",
-          "fileName": "pak10_dir.vpk",
+          "fileName": "pak91_dir.vpk",
+          "size": 48409560,
           "infoRu": "Меняет ландшафт на темный и низко-полигонный",
           "infoEn": "Replaces the terrain with a dark low-poly style",
           "image": "DarkPoly.jpg",
@@ -31,7 +33,8 @@
         {
           "id": "terrain_lowpoly",
           "name": "LowPoly",
-          "fileName": "pak12_dir.vpk",
+          "fileName": "pak89_dir.vpk",
+          "size": 15313011,
           "infoRu": "Меняет ландшафт на низко-полигонный",
           "infoEn": "Replaces the terrain with a low-poly style",
           "image": "LowPoly.jpg",
@@ -40,7 +43,8 @@
         {
           "id": "terrain_simpledark",
           "name": "Simple Dark",
-          "fileName": "pak15_dir.vpk",
+          "fileName": "pak86_dir.vpk",
+          "size": 33586748,
           "infoRu": "Меняет ландшафт на темный и упрощенный",
           "infoEn": "Replaces the terrain with a simplified dark style",
           "image": "SimpleDark.jpg",
@@ -49,7 +53,8 @@
         {
           "id": "terrain_simpledarkv1",
           "name": "Simple Dark v1",
-          "fileName": "pak07_dir.vpk",
+          "fileName": "pak94_dir.vpk",
+          "size": 556707,
           "infoRu": "Меняет ландшафт на темный и упрощенный",
           "infoEn": "Replaces the terrain with a simplified dark style",
           "image": "SimpleDarkv1.jpg",
@@ -58,7 +63,8 @@
         {
           "id": "terrain_simplegreen",
           "name": "Simple Green",
-          "fileName": "pak17_dir.vpk",
+          "fileName": "pak84_dir.vpk",
+          "size": 35441825,
           "infoRu": "Меняет ландшафт на зеленый и упрощенный",
           "infoEn": "Replaces the terrain with a simplified green style",
           "image": "SimpleGreen.jpg",
@@ -75,7 +81,8 @@
         {
           "id": "tree_cartoon",
           "name": "Cartoon",
-          "fileName": "pak51_dir.vpk",
+          "fileName": "pak50_dir.vpk",
+          "size": 2105414,
           "infoRu": "Меняет деревья на мультяшные",
           "infoEn": "Replaces trees with cartoon models",
           "image": "Cartoon.jpg",
@@ -84,7 +91,8 @@
         {
           "id": "tree_cone",
           "name": "Cone",
-          "fileName": "pak52_dir.vpk",
+          "fileName": "pak49_dir.vpk",
+          "size": 498915,
           "infoRu": "Меняет деревья на сосны",
           "infoEn": "Replaces trees with pine trees",
           "image": "Cone.jpg",
@@ -93,7 +101,8 @@
         {
           "id": "tree_lowpoly",
           "name": "LowPoly",
-          "fileName": "pak53_dir.vpk",
+          "fileName": "pak48_dir.vpk",
+          "size": 9710521,
           "infoRu": "Меняет деревья на низко-полигонные",
           "infoEn": "Replaces trees with low-poly models",
           "image": "LowPoly_Trees.jpg",
@@ -102,7 +111,8 @@
         {
           "id": "tree_lowpolyv1",
           "name": "LowPoly v1",
-          "fileName": "pak54_dir.vpk",
+          "fileName": "pak47_dir.vpk",
+          "size": 774869,
           "infoRu": "Меняет деревья на низко-полигонные",
           "infoEn": "Replaces trees with low-poly models",
           "image": "LowPoly_v1.jpg",
@@ -111,7 +121,8 @@
         {
           "id": "tree_shrub",
           "name": "Shrub",
-          "fileName": "pak55_dir.vpk",
+          "fileName": "pak46_dir.vpk",
+          "size": 237721,
           "infoRu": "Меняет деревья на кустарники",
           "infoEn": "Replaces trees with shrubs",
           "image": "Shrub.jpg",
@@ -120,7 +131,8 @@
         {
           "id": "tree_small",
           "name": "Small",
-          "fileName": "pak56_dir.vpk",
+          "fileName": "pak45_dir.vpk",
+          "size": 615400,
           "infoRu": "Меняет деревья на маленькие",
           "infoEn": "Replaces trees with small models",
           "image": "Small.png",
@@ -137,7 +149,8 @@
         {
           "id": "shader_crispfow",
           "name": "Crisp Fow",
-          "fileName": "pak09_dir.vpk",
+          "fileName": "pak92_dir.vpk",
+          "size": 7963,
           "infoRu": "Туман войны с четкими краями",
           "infoEn": "Fog of war with crisp edges",
           "image": "CrispFow.jpg",
@@ -146,7 +159,8 @@
         {
           "id": "shader_simplefow",
           "name": "Simple Fow",
-          "fileName": "pak38_dir.vpk",
+          "fileName": "pak63_dir.vpk",
+          "size": 6894,
           "infoRu": "Туман войны с упрощёнными краями",
           "infoEn": "Fog of war with simplified edges",
           "image": "SimpleShader.jpg",
@@ -163,7 +177,8 @@
         {
           "id": "lasthit_golden",
           "name": "Lasthit Golden Shards",
-          "fileName": "pak35_dir.vpk",
+          "fileName": "pak66_dir.vpk",
+          "size": 2251,
           "infoRu": "Добавляет эффект рассыпающихся монет при ластхитах",
           "infoEn": "Adds a golden shard scatter effect on last hits",
           "image": "GoldenShards.jpg",
@@ -180,7 +195,8 @@
         {
           "id": "deny_question",
           "name": "Deny ?",
-          "fileName": "pak23_dir.vpk",
+          "fileName": "pak78_dir.vpk",
+          "size": 2147,
           "infoRu": "Добавляет эффект со знаком ? при денаях",
           "infoEn": "Adds a question mark effect on denies",
           "image": "QuestionDeny.jpg",
@@ -189,7 +205,8 @@
         {
           "id": "deny_soul",
           "name": "Deny Soul",
-          "fileName": "pak22_dir.vpk",
+          "fileName": "pak79_dir.vpk",
+          "size": 4102,
           "infoRu": "Добавляет эффект развеивания души при денаях",
           "infoEn": "Adds a soul dispersion effect on denies",
           "image": "SoulDeny.jpg",
@@ -206,21 +223,24 @@
         {
           "id": "hud_defaultlite",
           "name": "Default Lite Hud",
-          "fileName": "pak46_dir.vpk",
+          "fileName": "pak55_dir.vpk",
+          "size": 586981,
           "infoRu": "Облегчённый стандартный HUD: вместо текстур фона полупрозрачные панели",
           "infoEn": "A lighter default HUD: translucent panels instead of background textures"
         },
         {
           "id": "hud_smaller",
           "name": "Smaller Hud",
-          "fileName": "pak67_dir.vpk",
+          "fileName": "pak34_dir.vpk",
+          "size": 248637,
           "infoRu": "Уменьшает HUD",
           "infoEn": "Makes the HUD smaller"
         },
         {
           "id": "hud_transparent",
           "name": "Transparent Hud",
-          "fileName": "pak28_dir.vpk",
+          "fileName": "pak73_dir.vpk",
+          "size": 1350264,
           "infoRu": "Делает большинство элементов HUD прозрачными, удаляет некоторые бесполезные функции, обязательно используйте стандартный HUD",
           "infoEn": "Makes most HUD elements transparent, removes unnecessary features; use default HUD",
           "image": "TransparentHud.jpg",
@@ -237,7 +257,8 @@
         {
           "id": "opt_baseattacks",
           "name": "Base Attacks",
-          "fileName": "pak04_dir.vpk",
+          "fileName": "pak97_dir.vpk",
+          "size": 108263,
           "infoRu": "Упрощает авто атаки героев",
           "infoEn": "Simplifies hero auto attacks",
           "image": "Base_Attacks.jpg",
@@ -246,7 +267,8 @@
         {
           "id": "opt_dryriver",
           "name": "Dry River",
-          "fileName": "pak57_dir.vpk",
+          "fileName": "pak44_dir.vpk",
+          "size": 71904,
           "infoRu": "Убирает речку",
           "infoEn": "Removes the river",
           "image": "DryRiver.jpg",
@@ -255,7 +277,8 @@
         {
           "id": "opt_misc",
           "name": "Misc Optimizations",
-          "fileName": "pak59_dir.vpk",
+          "fileName": "pak42_dir.vpk",
+          "size": 254264,
           "infoRu": "Удаляет эффекты частиц на зданиях, частицы снарядов/разрушений от атак башен, упрощает эффект глифа",
           "infoEn": "Removes particle effects on buildings, projectile/destruction particles from tower attacks, simplifies glyph effect",
           "image": "MiscOptimizations.jpg",
@@ -264,21 +287,24 @@
         {
           "id": "opt_mapeffects",
           "name": "No Unnecessary Map Effects",
-          "fileName": "pak37_dir.vpk",
+          "fileName": "pak64_dir.vpk",
+          "size": 256577,
           "infoRu": "Удаляет лишние эффекты на карте: птиц, бабочек, насекомых, огни, свечение и анимацию течения воды",
           "infoEn": "Removes unnecessary map effects: birds, butterflies, insects, flames, glows and flowing water animation"
         },
         {
           "id": "opt_models",
           "name": "No Unnecessary Models",
-          "fileName": "pak36_dir.vpk",
+          "fileName": "pak65_dir.vpk",
+          "size": 1773950,
           "infoRu": "Удаляет лишние декоративные модели на карте: кусты, цветы, камни, мусор, свечи, животных, украшения лагерей и т.п.",
           "infoEn": "Removes unnecessary decorative models from the map: bushes, flowers, rocks, debris, candles, wildlife, camp decorations, etc."
         },
         {
           "id": "opt_removefoliage",
           "name": "Remove Foliage",
-          "fileName": "pak58_dir.vpk",
+          "fileName": "pak43_dir.vpk",
+          "size": 1835813,
           "infoRu": "Удаляет кусты, цветы, камни и другие элементы ландшафта",
           "infoEn": "Removes bushes, flowers, rocks and other landscape elements",
           "image": "RemoveFoliage.jpg",
@@ -287,7 +313,8 @@
         {
           "id": "opt_heroRenders",
           "name": "Remove Hero Renders",
-          "fileName": "pak29_dir.vpk",
+          "fileName": "pak72_dir.vpk",
+          "size": 420964,
           "infoRu": "Удаляет предварительный просмотр героев и рендеры в главном меню. Консольная команда \"map_enable_portrait_worlds 0\" делает тоже самое, однако она ломает отображение экранов MVP в начале матчей",
           "infoEn": "Removes hero previews and renders in the main menu. The console command \"map_enable_portrait_worlds 0\" does the same, but breaks MVP screen display at the start of matches",
           "image": "RemoveHeroRenders.jpg",
@@ -296,7 +323,8 @@
         {
           "id": "opt_showcases",
           "name": "Remove Showcases",
-          "fileName": "pak30_dir.vpk",
+          "fileName": "pak71_dir.vpk",
+          "size": 56679,
           "infoRu": "Удаляет витрины профилей и анимацию",
           "infoEn": "Removes profile showcases and animations",
           "image": "RemoveShowcases.jpg",
@@ -305,21 +333,24 @@
         {
           "id": "opt_sprays",
           "name": "Remove Sprays",
-          "fileName": "pak24_dir.vpk",
+          "fileName": "pak77_dir.vpk",
+          "size": 36291,
           "infoRu": "Удаляет спреи",
           "infoEn": "Removes sprays"
         },
         {
           "id": "opt_weather",
           "name": "Remove Weather Effects",
-          "fileName": "pak25_dir.vpk",
+          "fileName": "pak76_dir.vpk",
+          "size": 79112,
           "infoRu": "Удаляет погодные эффекты",
           "infoEn": "Removes weather effects"
         },
         {
           "id": "opt_spellitems",
           "name": "Spell & Items",
-          "fileName": "pak05_dir.vpk",
+          "fileName": "pak96_dir.vpk",
+          "size": 2272541,
           "infoRu": "Упрощает визуальные эффекты заклинаний и предметов",
           "infoEn": "Simplifies visual effects of spells and items",
           "image": "SpellItems.jpg",
@@ -328,7 +359,8 @@
         {
           "id": "opt_tinker",
           "name": "Tinker Lite Machines",
-          "fileName": "pak13_dir.vpk",
+          "fileName": "pak88_dir.vpk",
+          "size": 38949,
           "infoRu": "Делает марши тинкера более минималистичными",
           "infoEn": "Makes Tinker's marches more minimalistic",
           "image": "TinkerLiteMachines.jpg",
@@ -352,35 +384,40 @@
         {
           "id": "spec_largerminimap",
           "name": "Larger Minimap",
-          "fileName": "pak98_dir.vpk",
+          "fileName": "pak03_dir.vpk",
+          "size": 131178,
           "infoRu": "Увеличивает миникарту. Вместе с худом из раздела «Худы» нижняя панель худа станет стандартной",
           "infoEn": "Makes the minimap larger. With a HUD from the HUDs section, that HUD's bottom panel turns back to default"
         },
         {
           "id": "spec_largertimer",
           "name": "Larger Timer",
-          "fileName": "pak99_dir.vpk",
+          "fileName": "pak02_dir.vpk",
+          "size": 72072,
           "infoRu": "Увеличивает игровой таймер. Вместе с худом из раздела «Худы» верхняя панель худа станет стандартной",
           "infoEn": "Makes the game timer larger. With a HUD from the HUDs section, that HUD's top bar turns back to default"
         },
         {
           "id": "spec_objectivetimers",
           "name": "Objective Timers",
-          "fileName": "pak76_dir.vpk",
+          "fileName": "pak25_dir.vpk",
+          "size": 12003,
           "infoRu": "Делает таймеры игровых событий компактными: только иконка и обратный отсчёт, без названий",
           "infoEn": "Makes objective timers compact: just an icon and a countdown, no names"
         },
         {
           "id": "spec_removeinnate",
           "name": "Remove Innate Icon",
-          "fileName": "pak49_dir.vpk",
+          "fileName": "pak52_dir.vpk",
+          "size": 3410,
           "infoRu": "Убирает иконку врождённой способности героя из HUD",
           "infoEn": "Removes the hero's innate ability icon from the HUD"
         },
         {
           "id": "spec_networth",
           "name": "Show Networth",
-          "fileName": "pak26_dir.vpk",
+          "fileName": "pak75_dir.vpk",
+          "size": 3494,
           "infoRu": "Показывает текущий нетворс под крипстатом",
           "infoEn": "Shows current networth below the creep score",
           "image": "ShowNetworth.jpg",
@@ -389,7 +426,8 @@
         {
           "id": "spec_techies",
           "name": "Techies Mine Radius",
-          "fileName": "pak21_dir.vpk",
+          "fileName": "pak80_dir.vpk",
+          "size": 5316,
           "infoRu": "Добавляет радиусы взрыва всем минам течиса",
           "infoEn": "Shows explosion radius for all Techies mines",
           "image": "TechiesMineRadius.jpg",
@@ -398,14 +436,16 @@
         {
           "id": "spec_techiesminimapicon",
           "name": "Techies Minimap Hero Icon",
-          "fileName": "pak50_dir.vpk",
+          "fileName": "pak51_dir.vpk",
+          "size": 701728,
           "infoRu": "Меняет иконку Течиса на миникарте",
           "infoEn": "Changes the Techies icon on the minimap"
         },
         {
           "id": "spec_tower",
           "name": "Towers Radiuses",
-          "fileName": "pak34_dir.vpk",
+          "fileName": "pak67_dir.vpk",
+          "size": 11624,
           "infoRu": "Добавляет радиусы атаки и реагра под башнями",
           "infoEn": "Shows tower attack and re-aggro radiuses under towers",
           "image": "TowerRe-AggroRadius.jpg",
@@ -422,28 +462,32 @@
         {
           "id": "sound_ambient",
           "name": "Mute Ambient Sounds",
-          "fileName": "pak33_dir.vpk",
+          "fileName": "pak68_dir.vpk",
+          "size": 28555,
           "infoRu": "Удаляет звуки окружающей среды",
           "infoEn": "Removes ambient sounds"
         },
         {
           "id": "sound_announcer",
           "name": "Mute Default Announcer",
-          "fileName": "pak08_dir.vpk",
+          "fileName": "pak93_dir.vpk",
+          "size": 3356445,
           "infoRu": "Удаляет стандартные голосовые сообщения и сообщения о серии убийств",
           "infoEn": "Removes default voice messages and kill streak announcements"
         },
         {
           "id": "sound_taunt",
           "name": "Mute Taunt Sounds",
-          "fileName": "pak27_dir.vpk",
+          "fileName": "pak74_dir.vpk",
+          "size": 456528,
           "infoRu": "Удаляет звуки насмешек",
           "infoEn": "Removes taunt sounds"
         },
         {
           "id": "sound_revertping",
           "name": "Revert Ping Sounds",
-          "fileName": "pak31_dir.vpk",
+          "fileName": "pak70_dir.vpk",
+          "size": 2255478,
           "infoRu": "Возвращает старый звук пингам, который был до патча 7.39",
           "infoEn": "Restores the old ping sounds that existed before patch 7.39"
         }
@@ -458,7 +502,8 @@
         {
           "id": "bg_cloudytree",
           "name": "Cloudy Tree",
-          "fileName": "pak39_dir.vpk",
+          "fileName": "pak62_dir.vpk",
+          "size": 2329765,
           "infoRu": "Добавляет облачное дерево на задний фон главного меню",
           "infoEn": "Adds a cloudy tree to the main menu background",
           "image": "CloudyTree.jpg",
@@ -467,7 +512,8 @@
         {
           "id": "bg_fieldgrass",
           "name": "Field Grass",
-          "fileName": "pak42_dir.vpk",
+          "fileName": "pak59_dir.vpk",
+          "size": 1495564,
           "infoRu": "Добавляет полевую траву на задний фон главного меню",
           "infoEn": "Adds field grass to the main menu background",
           "image": "FieldGrass.jpg",
@@ -476,7 +522,8 @@
         {
           "id": "bg_minecraftrain",
           "name": "Minecraft Rain",
-          "fileName": "pak45_dir.vpk",
+          "fileName": "pak56_dir.vpk",
+          "size": 9463564,
           "infoRu": "Добавляет дождь из майнкрафта на задний фон главного меню",
           "infoEn": "Adds Minecraft rain to the main menu background",
           "image": "MinecraftRain.jpg",
@@ -485,7 +532,8 @@
         {
           "id": "bg_pineforest",
           "name": "Pine Forest",
-          "fileName": "pak47_dir.vpk",
+          "fileName": "pak54_dir.vpk",
+          "size": 8598022,
           "infoRu": "Добавляет сосновый лес на задний фон главного меню",
           "infoEn": "Adds a pine forest to the main menu background",
           "image": "PineForest.jpg",
@@ -494,7 +542,8 @@
         {
           "id": "bg_rainyday",
           "name": "Rainy Day",
-          "fileName": "pak41_dir.vpk",
+          "fileName": "pak60_dir.vpk",
+          "size": 20259335,
           "infoRu": "Добавляет дождливый день на задний фон главного меню",
           "infoEn": "Adds a rainy day to the main menu background",
           "image": "RainyDay.jpg",
@@ -503,7 +552,8 @@
         {
           "id": "bg_sakura",
           "name": "Sakura",
-          "fileName": "pak48_dir.vpk",
+          "fileName": "pak53_dir.vpk",
+          "size": 12292047,
           "infoRu": "Добавляет сакуру на задний фон главного меню",
           "infoEn": "Adds sakura to the main menu background",
           "image": "Sakura.jpg",
@@ -512,7 +562,8 @@
         {
           "id": "bg_shadowwreck",
           "name": "Shadow Wreck",
-          "fileName": "pak43_dir.vpk",
+          "fileName": "pak58_dir.vpk",
+          "size": 166998,
           "infoRu": "Добавляет теневое крушение на задний фон главного меню",
           "infoEn": "Adds Shadow Wreck to the main menu background",
           "image": "ShadowWreck.jpg",
@@ -521,7 +572,8 @@
         {
           "id": "bg_winterforest",
           "name": "Winter Forest",
-          "fileName": "pak44_dir.vpk",
+          "fileName": "pak57_dir.vpk",
+          "size": 16837286,
           "infoRu": "Добавляет зимний лес на задний фон главного меню",
           "infoEn": "Adds a winter forest to the main menu background",
           "image": "WinterForest.jpg",
@@ -530,7 +582,8 @@
         {
           "id": "bg_removemainmenu",
           "name": "Remove Main Menu Background",
-          "fileName": "pak40_dir.vpk",
+          "fileName": "pak61_dir.vpk",
+          "size": 9174,
           "infoRu": "Удаляет задний фон в главном меню",
           "infoEn": "Removes the background in the main menu",
           "image": "RemoveMainMenuBackground.jpg",
