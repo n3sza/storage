@@ -175,14 +175,14 @@
           "imageMaxHeight": 475
         },
         {
-          "id": "opt_tinker",
-          "name": "Tinker Lite Machines",
-          "fileName": "pak88_dir.vpk",
-          "size": 38949,
-          "infoRu": "Делает марши тинкера более минималистичными",
-          "infoEn": "Makes Tinker's marches more minimalistic",
-          "image": "TinkerLiteMachines.jpg",
-          "imageMaxHeight": 400
+          "id": "opt_minimize_spells",
+          "name": "Minimize Hero Spells",
+          "fileName": "pak90_dir.vpk",
+          "size": 758717,
+          "infoRu": "Упрощает эффекты заклинаний 44 героев и повышает FPS в драках. Лучше вместе со Spell & Items",
+          "infoEn": "Simplifies spell effects of 44 heroes and boosts FPS in teamfights. Best with Spell & Items",
+          "image": "MinimizeHeroSpells.jpg",
+          "imageMaxHeight": 450
         },
         {
           "id": "opt_textures",
