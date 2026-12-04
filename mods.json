@@ -5,34 +5,6 @@
   ],
   "sections": [
     {
-      "id": "trees",
-      "nameRu": "Деревья",
-      "nameEn": "Trees",
-      "singleSelect": true,
-      "items": [
-        {
-          "id": "tree_shrub",
-          "name": "Shrub",
-          "fileName": "pak46_dir.vpk",
-          "size": 237721,
-          "infoRu": "Меняет деревья на кустарники",
-          "infoEn": "Replaces trees with shrubs",
-          "image": "Shrub.jpg",
-          "imageMaxHeight": 300
-        },
-        {
-          "id": "tree_small",
-          "name": "Small",
-          "fileName": "pak45_dir.vpk",
-          "size": 615400,
-          "infoRu": "Меняет деревья на маленькие",
-          "infoEn": "Replaces trees with small models",
-          "image": "Small.png",
-          "imageMaxHeight": 300
-        }
-      ]
-    },
-    {
       "id": "shaders",
       "nameRu": "Шейдеры",
       "nameEn": "Shaders",
@@ -278,6 +250,16 @@
           "infoEn": "Shows current networth below the creep score",
           "image": "ShowNetworth.jpg",
           "imageMaxHeight": 250
+        },
+        {
+          "id": "tree_shrub",
+          "name": "Shrub Trees",
+          "fileName": "pak46_dir.vpk",
+          "size": 220040,
+          "infoRu": "Меняет деревья на кустарники",
+          "infoEn": "Replaces trees with shrubs",
+          "image": "Shrub.jpg",
+          "imageMaxHeight": 300
         },
         {
           "id": "spec_techies",
