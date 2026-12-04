@@ -1,0 +1,471 @@
+{
+  "configVersion": 2,
+  "mirrors": [
+    "https://github.com/n3sza/storage/releases/download/mods/"
+  ],
+  "sections": [
+    {
+      "id": "landscapes",
+      "nameRu": "Ландшафты",
+      "nameEn": "Landscapes",
+      "singleSelect": true,
+      "items": [
+        {
+          "id": "terrain_dark",
+          "name": "Dark",
+          "fileName": "pak14_dir.vpk",
+          "infoRu": "Меняет ландшафт на темный",
+          "infoEn": "Replaces the terrain with a dark theme",
+          "image": "Dark.jpg",
+          "imageMaxHeight": 450
+        },
+        {
+          "id": "terrain_darkpoly",
+          "name": "DarkPoly",
+          "fileName": "pak10_dir.vpk",
+          "infoRu": "Меняет ландшафт на темный и низко-полигонный",
+          "infoEn": "Replaces the terrain with a dark low-poly style",
+          "image": "DarkPoly.jpg",
+          "imageMaxHeight": 450
+        },
+        {
+          "id": "terrain_lowpoly",
+          "name": "LowPoly",
+          "fileName": "pak12_dir.vpk",
+          "infoRu": "Меняет ландшафт на низко-полигонный",
+          "infoEn": "Replaces the terrain with a low-poly style",
+          "image": "LowPoly.jpg",
+          "imageMaxHeight": 450
+        },
+        {
+          "id": "terrain_simpledark",
+          "name": "Simple Dark",
+          "fileName": "pak15_dir.vpk",
+          "infoRu": "Меняет ландшафт на темный и упрощенный",
+          "infoEn": "Replaces the terrain with a simplified dark style",
+          "image": "SimpleDark.jpg",
+          "imageMaxHeight": 450
+        },
+        {
+          "id": "terrain_simpledarkv1",
+          "name": "Simple Dark v1",
+          "fileName": "pak07_dir.vpk",
+          "infoRu": "Меняет ландшафт на темный и упрощенный",
+          "infoEn": "Replaces the terrain with a simplified dark style",
+          "image": "SimpleDarkv1.jpg",
+          "imageMaxHeight": 450
+        },
+        {
+          "id": "terrain_simplegreen",
+          "name": "Simple Green",
+          "fileName": "pak17_dir.vpk",
+          "infoRu": "Меняет ландшафт на зеленый и упрощенный",
+          "infoEn": "Replaces the terrain with a simplified green style",
+          "image": "SimpleGreen.jpg",
+          "imageMaxHeight": 450
+        }
+      ]
+    },
+    {
+      "id": "trees",
+      "nameRu": "Деревья",
+      "nameEn": "Trees",
+      "singleSelect": true,
+      "items": [
+        {
+          "id": "tree_cartoon",
+          "name": "Cartoon",
+          "fileName": "pak16_dir.vpk",
+          "infoRu": "Меняет деревья на мультяшные",
+          "infoEn": "Replaces trees with cartoon models",
+          "image": "Cartoon.jpg",
+          "imageMaxHeight": 300
+        },
+        {
+          "id": "tree_cone",
+          "name": "Cone",
+          "fileName": "pak18_dir.vpk",
+          "infoRu": "Меняет деревья на сосны",
+          "infoEn": "Replaces trees with pine trees",
+          "image": "Cone.jpg",
+          "imageMaxHeight": 300
+        },
+        {
+          "id": "tree_lowpoly",
+          "name": "LowPoly",
+          "fileName": "pak20_dir.vpk",
+          "infoRu": "Меняет деревья на низко-полигонные",
+          "infoEn": "Replaces trees with low-poly models",
+          "image": "LowPoly_Trees.jpg",
+          "imageMaxHeight": 350
+        },
+        {
+          "id": "tree_lowpolyv1",
+          "name": "LowPoly v1",
+          "fileName": "pak32_dir.vpk",
+          "infoRu": "Меняет деревья на низко-полигонные",
+          "infoEn": "Replaces trees with low-poly models",
+          "image": "LowPoly_v1.jpg",
+          "imageMaxHeight": 350
+        },
+        {
+          "id": "tree_shrub",
+          "name": "Shrub",
+          "fileName": "pak19_dir.vpk",
+          "infoRu": "Меняет деревья на кустарники",
+          "infoEn": "Replaces trees with shrubs",
+          "image": "Shrub.jpg",
+          "imageMaxHeight": 300
+        },
+        {
+          "id": "tree_small",
+          "name": "Small",
+          "fileName": "pak11_dir.vpk",
+          "infoRu": "Меняет деревья на маленькие",
+          "infoEn": "Replaces trees with small models",
+          "image": "Small.png",
+          "imageMaxHeight": 300
+        }
+      ]
+    },
+    {
+      "id": "shaders",
+      "nameRu": "Шейдеры",
+      "nameEn": "Shaders",
+      "singleSelect": true,
+      "items": [
+        {
+          "id": "shader_crispfow",
+          "name": "Crisp Fow",
+          "fileName": "pak09_dir.vpk",
+          "infoRu": "Туман войны с четкими краями",
+          "infoEn": "Fog of war with crisp edges",
+          "image": "CrispFow.jpg",
+          "imageMaxHeight": 450
+        },
+        {
+          "id": "shader_simplefow",
+          "name": "Simple Fow",
+          "fileName": "pak38_dir.vpk",
+          "infoRu": "Туман войны с упрощёнными краями",
+          "infoEn": "Fog of war with simplified edges",
+          "image": "SimpleShader.jpg",
+          "imageMaxHeight": 450
+        }
+      ]
+    },
+    {
+      "id": "lasthits",
+      "nameRu": "Ластхиты",
+      "nameEn": "Last Hits",
+      "singleSelect": true,
+      "items": [
+        {
+          "id": "lasthit_golden",
+          "name": "Lasthit Golden Shards",
+          "fileName": "pak35_dir.vpk",
+          "infoRu": "Добавляет эффект рассыпающихся монет при ластхитах",
+          "infoEn": "Adds a golden shard scatter effect on last hits",
+          "image": "GoldenShards.jpg",
+          "imageMaxHeight": 475
+        }
+      ]
+    },
+    {
+      "id": "denies",
+      "nameRu": "Денаи",
+      "nameEn": "Denies",
+      "singleSelect": true,
+      "items": [
+        {
+          "id": "deny_question",
+          "name": "Deny ?",
+          "fileName": "pak23_dir.vpk",
+          "infoRu": "Добавляет эффект со знаком ? при денаях",
+          "infoEn": "Adds a question mark effect on denies",
+          "image": "QuestionDeny.jpg",
+          "imageMaxHeight": 300
+        },
+        {
+          "id": "deny_soul",
+          "name": "Deny Soul",
+          "fileName": "pak22_dir.vpk",
+          "infoRu": "Добавляет эффект развеивания души при денаях",
+          "infoEn": "Adds a soul dispersion effect on denies",
+          "image": "SoulDeny.jpg",
+          "imageMaxHeight": 350
+        }
+      ]
+    },
+    {
+      "id": "optimizations",
+      "nameRu": "Оптимизации",
+      "nameEn": "Optimizations",
+      "singleSelect": false,
+      "items": [
+        {
+          "id": "opt_baseattacks",
+          "name": "Base Attacks",
+          "fileName": "pak04_dir.vpk",
+          "infoRu": "Упрощает авто атаки героев",
+          "infoEn": "Simplifies hero auto attacks",
+          "image": "Base_Attacks.jpg",
+          "imageMaxHeight": 475
+        },
+        {
+          "id": "opt_dryriver",
+          "name": "Dry River",
+          "fileName": "pak02_dir.vpk",
+          "infoRu": "Убирает речку",
+          "infoEn": "Removes the river",
+          "image": "DryRiver.jpg",
+          "imageMaxHeight": 400
+        },
+        {
+          "id": "opt_misc",
+          "name": "Misc Optimizations",
+          "fileName": "pak06_dir.vpk",
+          "infoRu": "Удаляет эффекты частиц на зданиях, частицы снарядов/разрушений от атак башен, упрощает эффект глифа",
+          "infoEn": "Removes particle effects on buildings, projectile/destruction particles from tower attacks, simplifies glyph effect",
+          "image": "MiscOptimizations.jpg",
+          "imageMaxHeight": 450
+        },
+        {
+          "id": "opt_removefoliage",
+          "name": "Remove Foliage",
+          "fileName": "pak03_dir.vpk",
+          "infoRu": "Удаляет кусты, цветы, камни и другие элементы ландшафта",
+          "infoEn": "Removes bushes, flowers, rocks and other landscape elements",
+          "image": "RemoveFoliage.jpg",
+          "imageMaxHeight": 450
+        },
+        {
+          "id": "opt_heroRenders",
+          "name": "Remove Hero Renders",
+          "fileName": "pak29_dir.vpk",
+          "infoRu": "Удаляет предварительный просмотр героев и рендеры в главном меню. Консольная команда \"map_enable_portrait_worlds 0\" делает тоже самое, однако она ломает отображение экранов MVP в начале матчей",
+          "infoEn": "Removes hero previews and renders in the main menu. The console command \"map_enable_portrait_worlds 0\" does the same, but breaks MVP screen display at the start of matches",
+          "image": "RemoveHeroRenders.jpg",
+          "imageMaxHeight": 450
+        },
+        {
+          "id": "opt_showcases",
+          "name": "Remove Showcases",
+          "fileName": "pak30_dir.vpk",
+          "infoRu": "Удаляет витрины профилей и анимацию",
+          "infoEn": "Removes profile showcases and animations",
+          "image": "RemoveShowcases.jpg",
+          "imageMaxHeight": 450
+        },
+        {
+          "id": "opt_sprays",
+          "name": "Remove Sprays",
+          "fileName": "pak24_dir.vpk",
+          "infoRu": "Удаляет спреи",
+          "infoEn": "Removes sprays"
+        },
+        {
+          "id": "opt_weather",
+          "name": "Remove Weather Effects",
+          "fileName": "pak25_dir.vpk",
+          "infoRu": "Удаляет погодные эффекты",
+          "infoEn": "Removes weather effects"
+        },
+        {
+          "id": "opt_spellitems",
+          "name": "Spell & Items",
+          "fileName": "pak05_dir.vpk",
+          "infoRu": "Упрощает визуальные эффекты заклинаний и предметов",
+          "infoEn": "Simplifies visual effects of spells and items",
+          "image": "SpellItems.jpg",
+          "imageMaxHeight": 475
+        },
+        {
+          "id": "opt_tinker",
+          "name": "Tinker Lite Machines",
+          "fileName": "pak13_dir.vpk",
+          "infoRu": "Делает марши тинкера более минималистичными",
+          "infoEn": "Makes Tinker's marches more minimalistic",
+          "image": "TinkerLiteMachines.jpg",
+          "imageMaxHeight": 400
+        },
+        {
+          "id": "opt_textures",
+          "name": "Textures",
+          "type": "textures_dropdown",
+          "infoRu": "Изменяет качество текстур в Dota 2 через конфиг настроек графики video.txt",
+          "infoEn": "Changes texture quality in Dota 2 via graphics config video.txt"
+        }
+      ]
+    },
+    {
+      "id": "special",
+      "nameRu": "Спец Возможности",
+      "nameEn": "Special Features",
+      "singleSelect": false,
+      "items": [
+        {
+          "id": "spec_tower",
+          "name": "Towers Radiuses",
+          "fileName": "pak34_dir.vpk",
+          "infoRu": "Добавляет радиусы атаки и реагра под башнями",
+          "infoEn": "Shows tower attack and re-aggro radiuses under towers",
+          "image": "TowerRe-AggroRadius.jpg",
+          "imageMaxHeight": 450
+        },
+        {
+          "id": "spec_techies",
+          "name": "Techies Mine Radius",
+          "fileName": "pak21_dir.vpk",
+          "infoRu": "Добавляет радиусы взрыва всем минам течиса",
+          "infoEn": "Shows explosion radius for all Techies mines",
+          "image": "TechiesMineRadius.jpg",
+          "imageMaxHeight": 450
+        },
+        {
+          "id": "spec_transpHud",
+          "name": "Transparent Hud",
+          "fileName": "pak28_dir.vpk",
+          "infoRu": "Делает большинство элементов HUD прозрачными, удаляет некоторые бесполезные функции, обязательно используйте стандартный HUD",
+          "infoEn": "Makes most HUD elements transparent, removes unnecessary features; use default HUD",
+          "image": "TransparentHud.jpg",
+          "imageMaxHeight": 470
+        },
+        {
+          "id": "spec_networth",
+          "name": "Show Networth",
+          "fileName": "pak26_dir.vpk",
+          "infoRu": "Показывает текущий нетворс под крипстатом",
+          "infoEn": "Shows current networth below the creep score",
+          "image": "ShowNetworth.jpg",
+          "imageMaxHeight": 250
+        }
+      ]
+    },
+    {
+      "id": "sounds",
+      "nameRu": "Звуки",
+      "nameEn": "Sounds",
+      "singleSelect": false,
+      "items": [
+        {
+          "id": "sound_ambient",
+          "name": "Mute Ambient Sounds",
+          "fileName": "pak33_dir.vpk",
+          "infoRu": "Удаляет звуки окружающей среды",
+          "infoEn": "Removes ambient sounds"
+        },
+        {
+          "id": "sound_announcer",
+          "name": "Mute Default Announcer",
+          "fileName": "pak08_dir.vpk",
+          "infoRu": "Удаляет стандартные голосовые сообщения и сообщения о серии убийств",
+          "infoEn": "Removes default voice messages and kill streak announcements"
+        },
+        {
+          "id": "sound_taunt",
+          "name": "Mute Taunt Sounds",
+          "fileName": "pak27_dir.vpk",
+          "infoRu": "Удаляет звуки насмешек",
+          "infoEn": "Removes taunt sounds"
+        },
+        {
+          "id": "sound_revertping",
+          "name": "Revert Ping Sounds",
+          "fileName": "pak31_dir.vpk",
+          "infoRu": "Возвращает старый звук пингам, который был до патча 7.39",
+          "infoEn": "Restores the old ping sounds that existed before patch 7.39"
+        }
+      ]
+    },
+    {
+      "id": "backgrounds",
+      "nameRu": "Задние фоны",
+      "nameEn": "Backgrounds",
+      "singleSelect": true,
+      "items": [
+        {
+          "id": "bg_cloudytree",
+          "name": "Cloudy Tree",
+          "fileName": "pak39_dir.vpk",
+          "infoRu": "Добавляет облачное дерево на задний фон главного меню",
+          "infoEn": "Adds a cloudy tree to the main menu background",
+          "image": "CloudyTree.jpg",
+          "imageMaxHeight": 350
+        },
+        {
+          "id": "bg_fieldgrass",
+          "name": "Field Grass",
+          "fileName": "pak42_dir.vpk",
+          "infoRu": "Добавляет полевую траву на задний фон главного меню",
+          "infoEn": "Adds field grass to the main menu background",
+          "image": "FieldGrass.jpg",
+          "imageMaxHeight": 350
+        },
+        {
+          "id": "bg_minecraftrain",
+          "name": "Minecraft Rain",
+          "fileName": "pak45_dir.vpk",
+          "infoRu": "Добавляет дождь из майнкрафта на задний фон главного меню",
+          "infoEn": "Adds Minecraft rain to the main menu background",
+          "image": "MinecraftRain.jpg",
+          "imageMaxHeight": 350
+        },
+        {
+          "id": "bg_pineforest",
+          "name": "Pine Forest",
+          "fileName": "pak47_dir.vpk",
+          "infoRu": "Добавляет сосновый лес на задний фон главного меню",
+          "infoEn": "Adds a pine forest to the main menu background",
+          "image": "PineForest.jpg",
+          "imageMaxHeight": 350
+        },
+        {
+          "id": "bg_rainyday",
+          "name": "Rainy Day",
+          "fileName": "pak41_dir.vpk",
+          "infoRu": "Добавляет дождливый день на задний фон главного меню",
+          "infoEn": "Adds a rainy day to the main menu background",
+          "image": "RainyDay.jpg",
+          "imageMaxHeight": 350
+        },
+        {
+          "id": "bg_sakura",
+          "name": "Sakura",
+          "fileName": "pak48_dir.vpk",
+          "infoRu": "Добавляет сакуру на задний фон главного меню",
+          "infoEn": "Adds sakura to the main menu background",
+          "image": "Sakura.jpg",
+          "imageMaxHeight": 350
+        },
+        {
+          "id": "bg_shadowwreck",
+          "name": "Shadow Wreck",
+          "fileName": "pak43_dir.vpk",
+          "infoRu": "Добавляет теневое крушение на задний фон главного меню",
+          "infoEn": "Adds Shadow Wreck to the main menu background",
+          "image": "ShadowWreck.jpg",
+          "imageMaxHeight": 350
+        },
+        {
+          "id": "bg_winterforest",
+          "name": "Winter Forest",
+          "fileName": "pak44_dir.vpk",
+          "infoRu": "Добавляет зимний лес на задний фон главного меню",
+          "infoEn": "Adds a winter forest to the main menu background",
+          "image": "WinterForest.jpg",
+          "imageMaxHeight": 350
+        },
+        {
+          "id": "bg_removemainmenu",
+          "name": "Remove Main Menu Background",
+          "fileName": "pak40_dir.vpk",
+          "infoRu": "Удаляет задний фон в главном меню",
+          "infoEn": "Removes the background in the main menu",
+          "image": "RemoveMainMenuBackground.jpg",
+          "imageMaxHeight": 450
+        }
+      ]
+    }
+  ]
+}
