@@ -5,119 +5,11 @@
   ],
   "sections": [
     {
-      "id": "landscapes",
-      "nameRu": "Ландшафты",
-      "nameEn": "Landscapes",
-      "singleSelect": true,
-      "items": [
-        {
-          "id": "terrain_dark",
-          "name": "Dark",
-          "fileName": "pak87_dir.vpk",
-          "size": 33089193,
-          "infoRu": "Меняет ландшафт на темный",
-          "infoEn": "Replaces the terrain with a dark theme",
-          "image": "Dark.jpg",
-          "imageMaxHeight": 450
-        },
-        {
-          "id": "terrain_darkpoly",
-          "name": "DarkPoly",
-          "fileName": "pak91_dir.vpk",
-          "size": 48409560,
-          "infoRu": "Меняет ландшафт на темный и низко-полигонный",
-          "infoEn": "Replaces the terrain with a dark low-poly style",
-          "image": "DarkPoly.jpg",
-          "imageMaxHeight": 450
-        },
-        {
-          "id": "terrain_lowpoly",
-          "name": "LowPoly",
-          "fileName": "pak89_dir.vpk",
-          "size": 15313011,
-          "infoRu": "Меняет ландшафт на низко-полигонный",
-          "infoEn": "Replaces the terrain with a low-poly style",
-          "image": "LowPoly.jpg",
-          "imageMaxHeight": 450
-        },
-        {
-          "id": "terrain_simpledark",
-          "name": "Simple Dark",
-          "fileName": "pak86_dir.vpk",
-          "size": 33586748,
-          "infoRu": "Меняет ландшафт на темный и упрощенный",
-          "infoEn": "Replaces the terrain with a simplified dark style",
-          "image": "SimpleDark.jpg",
-          "imageMaxHeight": 450
-        },
-        {
-          "id": "terrain_simpledarkv1",
-          "name": "Simple Dark v1",
-          "fileName": "pak94_dir.vpk",
-          "size": 556707,
-          "infoRu": "Меняет ландшафт на темный и упрощенный",
-          "infoEn": "Replaces the terrain with a simplified dark style",
-          "image": "SimpleDarkv1.jpg",
-          "imageMaxHeight": 450
-        },
-        {
-          "id": "terrain_simplegreen",
-          "name": "Simple Green",
-          "fileName": "pak84_dir.vpk",
-          "size": 35441825,
-          "infoRu": "Меняет ландшафт на зеленый и упрощенный",
-          "infoEn": "Replaces the terrain with a simplified green style",
-          "image": "SimpleGreen.jpg",
-          "imageMaxHeight": 450
-        }
-      ]
-    },
-    {
       "id": "trees",
       "nameRu": "Деревья",
       "nameEn": "Trees",
       "singleSelect": true,
       "items": [
-        {
-          "id": "tree_cartoon",
-          "name": "Cartoon",
-          "fileName": "pak50_dir.vpk",
-          "size": 2105414,
-          "infoRu": "Меняет деревья на мультяшные",
-          "infoEn": "Replaces trees with cartoon models",
-          "image": "Cartoon.jpg",
-          "imageMaxHeight": 300
-        },
-        {
-          "id": "tree_cone",
-          "name": "Cone",
-          "fileName": "pak49_dir.vpk",
-          "size": 498915,
-          "infoRu": "Меняет деревья на сосны",
-          "infoEn": "Replaces trees with pine trees",
-          "image": "Cone.jpg",
-          "imageMaxHeight": 300
-        },
-        {
-          "id": "tree_lowpoly",
-          "name": "LowPoly",
-          "fileName": "pak48_dir.vpk",
-          "size": 9710521,
-          "infoRu": "Меняет деревья на низко-полигонные",
-          "infoEn": "Replaces trees with low-poly models",
-          "image": "LowPoly_Trees.jpg",
-          "imageMaxHeight": 350
-        },
-        {
-          "id": "tree_lowpolyv1",
-          "name": "LowPoly v1",
-          "fileName": "pak47_dir.vpk",
-          "size": 774869,
-          "infoRu": "Меняет деревья на низко-полигонные",
-          "infoEn": "Replaces trees with low-poly models",
-          "image": "LowPoly_v1.jpg",
-          "imageMaxHeight": 350
-        },
         {
           "id": "tree_shrub",
           "name": "Shrub",
@@ -165,52 +57,6 @@
           "infoEn": "Fog of war with simplified edges",
           "image": "SimpleShader.jpg",
           "imageMaxHeight": 450
-        }
-      ]
-    },
-    {
-      "id": "lasthits",
-      "nameRu": "Ластхиты",
-      "nameEn": "Last Hits",
-      "singleSelect": true,
-      "items": [
-        {
-          "id": "lasthit_golden",
-          "name": "Lasthit Golden Shards",
-          "fileName": "pak66_dir.vpk",
-          "size": 2251,
-          "infoRu": "Добавляет эффект рассыпающихся монет при ластхитах",
-          "infoEn": "Adds a golden shard scatter effect on last hits",
-          "image": "GoldenShards.jpg",
-          "imageMaxHeight": 475
-        }
-      ]
-    },
-    {
-      "id": "denies",
-      "nameRu": "Денаи",
-      "nameEn": "Denies",
-      "singleSelect": true,
-      "items": [
-        {
-          "id": "deny_question",
-          "name": "Deny ?",
-          "fileName": "pak78_dir.vpk",
-          "size": 2147,
-          "infoRu": "Добавляет эффект со знаком ? при денаях",
-          "infoEn": "Adds a question mark effect on denies",
-          "image": "QuestionDeny.jpg",
-          "imageMaxHeight": 300
-        },
-        {
-          "id": "deny_soul",
-          "name": "Deny Soul",
-          "fileName": "pak79_dir.vpk",
-          "size": 4102,
-          "infoRu": "Добавляет эффект развеивания души при денаях",
-          "infoEn": "Adds a soul dispersion effect on denies",
-          "image": "SoulDeny.jpg",
-          "imageMaxHeight": 350
         }
       ]
     },
@@ -381,6 +227,16 @@
       "nameEn": "Special Features",
       "singleSelect": false,
       "items": [
+        {
+          "id": "terrain_dark",
+          "name": "Dark Landscape",
+          "fileName": "pak87_dir.vpk",
+          "size": 33089193,
+          "infoRu": "Меняет ландшафт на темный",
+          "infoEn": "Replaces the terrain with a dark theme",
+          "image": "Dark.jpg",
+          "imageMaxHeight": 450
+        },
         {
           "id": "spec_largerminimap",
           "name": "Larger Minimap",
