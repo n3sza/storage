@@ -224,7 +224,7 @@
           "id": "hud_defaultlite",
           "name": "Default Lite Hud",
           "fileName": "pak55_dir.vpk",
-          "size": 586981,
+          "size": 587077,
           "infoRu": "Облегчённый стандартный HUD: вместо текстур фона полупрозрачные панели",
           "infoEn": "A lighter default HUD: translucent panels instead of background textures"
         },
@@ -385,17 +385,17 @@
           "id": "spec_largerminimap",
           "name": "Larger Minimap",
           "fileName": "pak03_dir.vpk",
-          "size": 131178,
-          "infoRu": "Увеличивает миникарту. Вместе с худом из раздела «Худы» нижняя панель худа станет стандартной",
-          "infoEn": "Makes the minimap larger. With a HUD from the HUDs section, that HUD's bottom panel turns back to default"
+          "size": 9923,
+          "infoRu": "Увеличивает миникарту. Работает с любым худом",
+          "infoEn": "Makes the minimap larger. Works with any HUD"
         },
         {
           "id": "spec_largertimer",
           "name": "Larger Timer",
           "fileName": "pak02_dir.vpk",
-          "size": 72072,
-          "infoRu": "Увеличивает игровой таймер. Вместе с худом из раздела «Худы» верхняя панель худа станет стандартной",
-          "infoEn": "Makes the game timer larger. With a HUD from the HUDs section, that HUD's top bar turns back to default"
+          "size": 20033,
+          "infoRu": "Увеличивает игровой таймер. Работает с любым худом",
+          "infoEn": "Makes the game timer larger. Works with any HUD"
         },
         {
           "id": "spec_objectivetimers",
