@@ -138,22 +138,6 @@
       "singleSelect": false,
       "items": [
         {
-          "id": "spec_largerminimap",
-          "name": "Larger Minimap",
-          "fileName": "pak03_dir.vpk",
-          "size": 9923,
-          "infoRu": "Увеличивает миникарту. Работает с любым худом",
-          "infoEn": "Makes the minimap larger. Works with any HUD"
-        },
-        {
-          "id": "spec_largertimer",
-          "name": "Larger Timer",
-          "fileName": "pak02_dir.vpk",
-          "size": 20033,
-          "infoRu": "Увеличивает игровой таймер. Работает с любым худом",
-          "infoEn": "Makes the game timer larger. Works with any HUD"
-        },
-        {
           "id": "spec_objectivetimers",
           "name": "Objective Timers",
           "fileName": "pak25_dir.vpk",
