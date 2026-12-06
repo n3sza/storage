@@ -5,68 +5,6 @@
   ],
   "sections": [
     {
-      "id": "shaders",
-      "nameRu": "Шейдеры",
-      "nameEn": "Shaders",
-      "singleSelect": true,
-      "items": [
-        {
-          "id": "shader_crispfow",
-          "name": "Crisp Fow",
-          "fileName": "pak92_dir.vpk",
-          "size": 7963,
-          "infoRu": "Туман войны с четкими краями",
-          "infoEn": "Fog of war with crisp edges",
-          "image": "CrispFow.jpg",
-          "imageMaxHeight": 450
-        },
-        {
-          "id": "shader_simplefow",
-          "name": "Simple Fow",
-          "fileName": "pak63_dir.vpk",
-          "size": 6894,
-          "infoRu": "Туман войны с упрощёнными краями",
-          "infoEn": "Fog of war with simplified edges",
-          "image": "SimpleShader.jpg",
-          "imageMaxHeight": 450
-        }
-      ]
-    },
-    {
-      "id": "huds",
-      "nameRu": "Худы",
-      "nameEn": "HUDs",
-      "singleSelect": true,
-      "items": [
-        {
-          "id": "hud_defaultlite",
-          "name": "Default Lite Hud",
-          "fileName": "pak55_dir.vpk",
-          "size": 587077,
-          "infoRu": "Облегчённый стандартный HUD: вместо текстур фона полупрозрачные панели",
-          "infoEn": "A lighter default HUD: translucent panels instead of background textures"
-        },
-        {
-          "id": "hud_smaller",
-          "name": "Smaller Hud",
-          "fileName": "pak34_dir.vpk",
-          "size": 248637,
-          "infoRu": "Уменьшает HUD",
-          "infoEn": "Makes the HUD smaller"
-        },
-        {
-          "id": "hud_transparent",
-          "name": "Transparent Hud",
-          "fileName": "pak73_dir.vpk",
-          "size": 1350264,
-          "infoRu": "Делает большинство элементов HUD прозрачными, удаляет некоторые бесполезные функции, обязательно используйте стандартный HUD",
-          "infoEn": "Makes most HUD elements transparent, removes unnecessary features; use default HUD",
-          "image": "TransparentHud.jpg",
-          "imageMaxHeight": 470
-        }
-      ]
-    },
-    {
       "id": "optimizations",
       "nameRu": "Оптимизации",
       "nameEn": "Optimizations",
@@ -200,16 +138,6 @@
       "singleSelect": false,
       "items": [
         {
-          "id": "terrain_dark",
-          "name": "Dark Landscape",
-          "fileName": "pak87_dir.vpk",
-          "size": 33089193,
-          "infoRu": "Меняет ландшафт на темный",
-          "infoEn": "Replaces the terrain with a dark theme",
-          "image": "Dark.jpg",
-          "imageMaxHeight": 450
-        },
-        {
           "id": "spec_largerminimap",
           "name": "Larger Minimap",
           "fileName": "pak03_dir.vpk",
@@ -250,16 +178,6 @@
           "infoEn": "Shows current networth below the creep score",
           "image": "ShowNetworth.jpg",
           "imageMaxHeight": 250
-        },
-        {
-          "id": "tree_shrub",
-          "name": "Shrub Trees",
-          "fileName": "pak46_dir.vpk",
-          "size": 541575,
-          "infoRu": "Меняет деревья на кустарники",
-          "infoEn": "Replaces trees with shrubs",
-          "image": "Shrub.jpg",
-          "imageMaxHeight": 300
         },
         {
           "id": "spec_techies",
@@ -320,14 +238,6 @@
           "size": 456528,
           "infoRu": "Удаляет звуки насмешек",
           "infoEn": "Removes taunt sounds"
-        },
-        {
-          "id": "sound_revertping",
-          "name": "Revert Ping Sounds",
-          "fileName": "pak70_dir.vpk",
-          "size": 2255478,
-          "infoRu": "Возвращает старый звук пингам, который был до патча 7.39",
-          "infoEn": "Restores the old ping sounds that existed before patch 7.39"
         }
       ]
     },
