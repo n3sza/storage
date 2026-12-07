@@ -162,34 +162,6 @@
           "infoEn": "Shows current networth below the creep score",
           "image": "ShowNetworth.jpg",
           "imageMaxHeight": 250
-        },
-        {
-          "id": "spec_techies",
-          "name": "Techies Mine Radius",
-          "fileName": "pak80_dir.vpk",
-          "size": 5316,
-          "infoRu": "Добавляет радиусы взрыва всем минам течиса",
-          "infoEn": "Shows explosion radius for all Techies mines",
-          "image": "TechiesMineRadius.jpg",
-          "imageMaxHeight": 450
-        },
-        {
-          "id": "spec_techiesminimapicon",
-          "name": "Techies Minimap Hero Icon",
-          "fileName": "pak51_dir.vpk",
-          "size": 701728,
-          "infoRu": "Меняет иконку Течиса на миникарте",
-          "infoEn": "Changes the Techies icon on the minimap"
-        },
-        {
-          "id": "spec_tower",
-          "name": "Towers Radiuses",
-          "fileName": "pak67_dir.vpk",
-          "size": 11624,
-          "infoRu": "Добавляет радиусы атаки и реагра под башнями",
-          "infoEn": "Shows tower attack and re-aggro radiuses under towers",
-          "image": "TowerRe-AggroRadius.jpg",
-          "imageMaxHeight": 450
         }
       ]
     },
