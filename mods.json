@@ -188,6 +188,30 @@
           "imageMaxHeight": 350
         },
         {
+          "id": "bg_forest",
+          "name": "Forest",
+          "fileName": "pak50_dir.vpk",
+          "size": 7574758,
+          "infoRu": "Добавляет лес на задний фон главного меню",
+          "infoEn": "Adds a forest to the main menu background"
+        },
+        {
+          "id": "bg_lastmatch",
+          "name": "Last Match",
+          "fileName": "pak48_dir.vpk",
+          "size": 7784,
+          "infoRu": "Показывает на заднем фоне главного меню стандартный фон Доты с героем из вашего последнего матча, его счётом и предметами",
+          "infoEn": "Shows Dota's own main menu background with the hero from your last match, its score and items"
+        },
+        {
+          "id": "bg_lonetree",
+          "name": "Lone Tree Meadow",
+          "fileName": "pak49_dir.vpk",
+          "size": 8786026,
+          "infoRu": "Добавляет луг с одиноким деревом на задний фон главного меню",
+          "infoEn": "Adds a meadow with a lone tree to the main menu background"
+        },
+        {
           "id": "bg_minecraftrain",
           "name": "Minecraft Rain",
           "fileName": "pak56_dir.vpk",
