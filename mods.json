@@ -204,14 +204,6 @@
           "infoEn": "Shows Dota's own main menu background with the hero from your last match, its score and items"
         },
         {
-          "id": "bg_lonetree",
-          "name": "Lone Tree Meadow",
-          "fileName": "pak49_dir.vpk",
-          "size": 8786026,
-          "infoRu": "Добавляет луг с одиноким деревом на задний фон главного меню",
-          "infoEn": "Adds a meadow with a lone tree to the main menu background"
-        },
-        {
           "id": "bg_minecraftrain",
           "name": "Minecraft Rain",
           "fileName": "pak56_dir.vpk",
@@ -219,26 +211,6 @@
           "infoRu": "Добавляет дождь из майнкрафта на задний фон главного меню",
           "infoEn": "Adds Minecraft rain to the main menu background",
           "image": "MinecraftRain.jpg",
-          "imageMaxHeight": 350
-        },
-        {
-          "id": "bg_pineforest",
-          "name": "Pine Forest",
-          "fileName": "pak54_dir.vpk",
-          "size": 8598022,
-          "infoRu": "Добавляет сосновый лес на задний фон главного меню",
-          "infoEn": "Adds a pine forest to the main menu background",
-          "image": "PineForest.jpg",
-          "imageMaxHeight": 350
-        },
-        {
-          "id": "bg_rainyday",
-          "name": "Rainy Day",
-          "fileName": "pak60_dir.vpk",
-          "size": 20259335,
-          "infoRu": "Добавляет дождливый день на задний фон главного меню",
-          "infoEn": "Adds a rainy day to the main menu background",
-          "image": "RainyDay.jpg",
           "imageMaxHeight": 350
         },
         {
