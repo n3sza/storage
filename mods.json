@@ -14,7 +14,7 @@
           "id": "opt_dryriver",
           "name": "Dry River",
           "fileName": "pak44_dir.vpk",
-          "size": 71260,
+          "size": 68846,
           "infoRu": "Убирает речку",
           "infoEn": "Removes the river",
           "image": "DryRiver.jpg",
@@ -49,24 +49,6 @@
           "infoEn": "Removes unnecessary map effects: birds, butterflies, insects, flames, glows and flowing water animation"
         },
         {
-          "id": "opt_models",
-          "name": "No Unnecessary Models",
-          "fileName": "pak65_dir.vpk",
-          "size": 1773950,
-          "infoRu": "Удаляет лишние декоративные модели на карте: кусты, цветы, камни, мусор, свечи, животных, украшения лагерей и т.п.",
-          "infoEn": "Removes unnecessary decorative models from the map: bushes, flowers, rocks, debris, candles, wildlife, camp decorations, etc."
-        },
-        {
-          "id": "opt_removefoliage",
-          "name": "Remove Foliage",
-          "fileName": "pak43_dir.vpk",
-          "size": 1835169,
-          "infoRu": "Удаляет кусты, цветы, камни и другие элементы ландшафта",
-          "infoEn": "Removes bushes, flowers, rocks and other landscape elements",
-          "image": "RemoveFoliage.jpg",
-          "imageMaxHeight": 450
-        },
-        {
           "id": "opt_heroRenders",
           "name": "Remove Hero Renders",
           "fileName": "pak72_dir.vpk",
@@ -74,6 +56,16 @@
           "infoRu": "Удаляет предварительный просмотр героев и рендеры в главном меню. Консольная команда \"map_enable_portrait_worlds 0\" делает тоже самое, однако она ломает отображение экранов MVP в начале матчей",
           "infoEn": "Removes hero previews and renders in the main menu. The console command \"map_enable_portrait_worlds 0\" does the same, but breaks MVP screen display at the start of matches",
           "image": "RemoveHeroRenders.jpg",
+          "imageMaxHeight": 450
+        },
+        {
+          "id": "opt_map_decorations",
+          "name": "Remove Map Decorations",
+          "fileName": "pak66_dir.vpk",
+          "size": 2820562,
+          "infoRu": "Удаляет лишние декорации на карте: кусты, цветы, камни, мусор, свечи, животных, украшения лагерей и т.п.",
+          "infoEn": "Removes unnecessary map decorations: bushes, flowers, rocks, debris, candles, wildlife, camp decorations, etc.",
+          "image": "RemoveFoliage.jpg",
           "imageMaxHeight": 450
         },
         {
