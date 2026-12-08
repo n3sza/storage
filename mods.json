@@ -11,16 +11,6 @@
       "singleSelect": false,
       "items": [
         {
-          "id": "opt_baseattacks",
-          "name": "Base Attacks",
-          "fileName": "pak97_dir.vpk",
-          "size": 108263,
-          "infoRu": "Упрощает авто атаки героев",
-          "infoEn": "Simplifies hero auto attacks",
-          "image": "Base_Attacks.jpg",
-          "imageMaxHeight": 475
-        },
-        {
           "id": "opt_dryriver",
           "name": "Dry River",
           "fileName": "pak44_dir.vpk",
@@ -29,6 +19,16 @@
           "infoEn": "Removes the river",
           "image": "DryRiver.jpg",
           "imageMaxHeight": 400
+        },
+        {
+          "id": "opt_lite_spells",
+          "name": "Lite Spell Effects",
+          "fileName": "pak91_dir.vpk",
+          "size": 3133331,
+          "infoRu": "Упрощает эффекты способностей, предметов и автоатак и повышает FPS в драках",
+          "infoEn": "Simplifies effects of spells, items and auto attacks and boosts FPS in teamfights",
+          "image": "MinimizeHeroSpells.jpg",
+          "imageMaxHeight": 450
         },
         {
           "id": "opt_misc",
@@ -101,26 +101,6 @@
           "size": 78468,
           "infoRu": "Удаляет погодные эффекты",
           "infoEn": "Removes weather effects"
-        },
-        {
-          "id": "opt_spellitems",
-          "name": "Spell & Items",
-          "fileName": "pak96_dir.vpk",
-          "size": 2272541,
-          "infoRu": "Упрощает визуальные эффекты заклинаний и предметов",
-          "infoEn": "Simplifies visual effects of spells and items",
-          "image": "SpellItems.jpg",
-          "imageMaxHeight": 475
-        },
-        {
-          "id": "opt_minimize_spells",
-          "name": "Minimize Hero Spells",
-          "fileName": "pak90_dir.vpk",
-          "size": 758717,
-          "infoRu": "Упрощает эффекты заклинаний 44 героев и повышает FPS в драках. Лучше вместе со Spell & Items",
-          "infoEn": "Simplifies spell effects of 44 heroes and boosts FPS in teamfights. Best with Spell & Items",
-          "image": "MinimizeHeroSpells.jpg",
-          "imageMaxHeight": 450
         },
         {
           "id": "opt_textures",
