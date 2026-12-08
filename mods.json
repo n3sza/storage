@@ -31,24 +31,6 @@
           "imageMaxHeight": 450
         },
         {
-          "id": "opt_misc",
-          "name": "Misc Optimizations",
-          "fileName": "pak42_dir.vpk",
-          "size": 253620,
-          "infoRu": "Удаляет эффекты частиц на зданиях, частицы снарядов/разрушений от атак башен, упрощает эффект глифа",
-          "infoEn": "Removes particle effects on buildings, projectile/destruction particles from tower attacks, simplifies glyph effect",
-          "image": "MiscOptimizations.jpg",
-          "imageMaxHeight": 450
-        },
-        {
-          "id": "opt_mapeffects",
-          "name": "No Unnecessary Map Effects",
-          "fileName": "pak64_dir.vpk",
-          "size": 256577,
-          "infoRu": "Удаляет лишние эффекты на карте: птиц, бабочек, насекомых, огни, свечение и анимацию течения воды",
-          "infoEn": "Removes unnecessary map effects: birds, butterflies, insects, flames, glows and flowing water animation"
-        },
-        {
           "id": "opt_heroRenders",
           "name": "Remove Hero Renders",
           "fileName": "pak72_dir.vpk",
@@ -66,6 +48,16 @@
           "infoRu": "Удаляет лишние декорации на карте: кусты, цветы, камни, мусор, свечи, животных, украшения лагерей и т.п.",
           "infoEn": "Removes unnecessary map decorations: bushes, flowers, rocks, debris, candles, wildlife, camp decorations, etc.",
           "image": "RemoveFoliage.jpg",
+          "imageMaxHeight": 450
+        },
+        {
+          "id": "opt_map_effects",
+          "name": "Remove Map Effects",
+          "fileName": "pak69_dir.vpk",
+          "size": 358359,
+          "infoRu": "Удаляет лишние эффекты на карте: птиц, бабочек, насекомых, огни, свечение, анимацию течения воды, эффекты зданий и следы снарядов башен, упрощает эффект глифа",
+          "infoEn": "Removes unnecessary map effects: birds, butterflies, insects, flames, glows, flowing water animation, building effects and tower projectile trails, simplifies glyph effect",
+          "image": "MiscOptimizations.jpg",
           "imageMaxHeight": 450
         },
         {
