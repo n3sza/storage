@@ -193,7 +193,9 @@
           "fileName": "pak50_dir.vpk",
           "size": 7574758,
           "infoRu": "Добавляет лес на задний фон главного меню",
-          "infoEn": "Adds a forest to the main menu background"
+          "infoEn": "Adds a forest to the main menu background",
+          "image": "Forest.jpg",
+          "imageMaxHeight": 350
         },
         {
           "id": "bg_lastmatch",
